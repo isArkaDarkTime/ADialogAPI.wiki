@@ -14,7 +14,7 @@ This wiki provides comprehensive documentation for both server administrators an
 - [Action System](Actions) - Full list of all available actions.
 - [Commands & Permissions](Commands-and-Permissions) - Complete command and permission reference.
 
-**For Developers (API):**
+**For Developers (API) (In Future):**
 - [API Integration](API-Integration) - Adding ADialogAPI as a dependency.
 - [Events](Events) - Listening to dialog interactions.
 - [Programmatic Usage](API-Usage) - Opening dialogs via code.
